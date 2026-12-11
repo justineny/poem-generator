@@ -59,6 +59,10 @@ form {
   font-size: 16px;
 }
 
+.submit-button:hover {
+    background: #7d73ac;
+}
+
 .poem {
   background-color: rgb(228, 227, 247);
   border-left: 5px solid #7165af;
