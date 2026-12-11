@@ -1,0 +1,75 @@
+body {
+  background-color: #c0beda;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+a {
+  color: #7165af;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #50477c;
+}
+
+.container {
+  max-width: 600px;
+  margin: 120px auto;
+}
+
+header {
+  margin: 45px;
+}
+
+h1 {
+  font-size: 36px;
+  line-height: 1.5;
+  text-align: center;
+  color: #272044;
+}
+
+form {
+  padding: 30px;
+  background-color: rgb(228, 227, 247);
+  border-radius: 15px;
+  display: flex;
+  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+  margin-bottom: 30px;
+}
+
+.text-input {
+  padding: 16px;
+  border: 1px solid rgba(39, 33, 66, 0.5);
+  border-radius: 25px;
+  width: 80%;
+  font-size: 16px;
+  line-height: 20px;
+  color: #2f2752;
+}
+
+.submit-button {
+  margin-left: 10px;
+  border-radius: 30px;
+  border: none;
+  background: #7165af;
+  color: white;
+  padding: 15px 24px;
+  width: 120px;
+  font-size: 16px;
+}
+
+.poem {
+  background-color: rgb(228, 227, 247);
+  border-left: 5px solid #7165af;
+  border-radius: 10px;
+  box-shadow: 0px 20px 60px rgba(65, 50, 100, 0.08);
+  padding: 15px;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 15px;
+}
