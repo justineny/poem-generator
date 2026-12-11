@@ -10,36 +10,40 @@
   </head>
   <body>
     <div class="container">
-    <header>
-      <h1>AI Poem Generator</h1>
-    </header>
+      <header>
+        <h1>AI Poem Generator</h1>
+      </header>
 
-    <main>
-      <form id="form-poem-generator">
-        <input
-          type="text"
-          placeholder="Enter keyword"
-          required
-          class="text-input"
-          id="text-input-value"
-        />
-        <input type="submit" class="submit-button" />
-      </form>
+      <main>
+        <div class="form-container">
+          <form id="form-poem-generator">
+            <input
+              type="text"
+              placeholder="Enter keyword"
+              required
+              class="text-input"
+              id="text-input-value"
+            />
+            <input type="submit" class="submit-button" />
+          </form>
+          <div class="example-keywords">example: gemstone, forest, movies</div>
+        </div>
 
-      <div class="poem" id="poem"></div>
-    </main>
+        <div class="poem hidden" id="poem"></div>
+      </main>
 
-    <footer>
-      This AI project was coded by
-      <a href="https://github.com/justineny" target="_blank">Justine Yglesias</a
-      >, is open-sourced on
-      <a href="https://github.com/justineny/poem-generator" target="_blank"
-        >GitHub</a
-      >, and is hosted on
-      <a href="https://justineny.github.io/poem-generator/" target="_blank"
-        >GitHub Pages</a
-      >
-    </footer>
+      <footer>
+        This AI project was coded by
+        <a href="https://github.com/justineny" target="_blank"
+          >Justine Yglesias</a
+        >, is open-sourced on
+        <a href="https://github.com/justineny/poem-generator" target="_blank"
+          >GitHub</a
+        >, and is hosted on
+        <a href="https://justineny.github.io/poem-generator/" target="_blank"
+          >GitHub Pages</a
+        >
+      </footer>
     </div>
     <script src="src/index.js"></script>
   </body>
