@@ -72,6 +72,10 @@ form {
   line-height: 1.7;
 }
 
+.poem strong {
+    color: #7165af;
+}
+
 footer {
   text-align: center;
   margin-top: 30px;
